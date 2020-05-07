@@ -23,4 +23,6 @@ database: <DATABASE_NAME>[:<DATABASE_NAME_2>]
     - and | or: <JOIN_CONDITION>[:<JOIN_CONDITION_2>]
   where:
     - and | or: <WHERE_CONDITION>[:<WHERE_CONDITION_2>]
+  group_by:
+    - <COLUMN_NAME>
 ```
